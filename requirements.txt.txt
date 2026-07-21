@@ -1,0 +1,8 @@
+fastapi
+unicorn
+sentence-transformers
+faiss-cpu
+numpy
+pandas
+langchain
+python-multipart

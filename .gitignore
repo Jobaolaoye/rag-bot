@@ -1,0 +1,8 @@
+customer_support.pkl
+customer_support.index
+row_ids.npy
+
+__pycache__/
+*.pyc
+venv/
+.env
